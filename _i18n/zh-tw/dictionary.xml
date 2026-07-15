@@ -577,7 +577,6 @@
   <block id="a83e9f7623076b623810b57914d36eed" category="section-title">全新AWS區域支援</block>
   <block id="5eb162472268d73ff725b5895110cecd" category="paragraph">AWS雅加達地區（ap東南3區）現在支援此功能。Cloud Volumes ONTAP</block>
   <block id="d1ce20099e22fd96c2217da218a20a9e" category="inline-link">檢視Cloud Volumes ONTAP 支援區域的完整清單以供參閱</block>
-  <block id="efb1786cdf88244f9480e15cb039f942" category="paragraph"><block ref="efb1786cdf88244f9480e15cb039f942" category="inline-link-rx"></block></block>
   <block id="27c27f8e93050339d7c947d496a184e5" category="section-title">全新Azure區域支援</block>
   <block id="e9f9c72d103b21187e0da8b94a05a46c" category="paragraph">Azure Brazil東南亞地區現已支援此功能。Cloud Volumes ONTAP</block>
   <block id="c2d4a08230372ee80200724895518d5d" category="section-title">Google Cloud支援24個儲存VM</block>
@@ -699,7 +698,6 @@
   <block id="1c7a84870126840dd00b9ac34caafd27" category="paragraph">所有雲端供應商現在均可使用 Cloud Volumes ONTAP 9.11.1 P12 修補程式。BlueXP會提示您將現有系統升級至此修補程式版本。</block>
   <block id="8a1258bf37cf0340b92dd9f9ca39acfa" category="inline-link-macro">檢視 P12 修補程式中修正的錯誤清單</block>
   <block id="77c997cb28636ecd655e99756fdaa0ba" category="paragraph"><block ref="0b217e42c1535e947bb6ff7ef24ffc50" category="inline-link-macro-rx"></block> （需登入 NetApp 支援網站）。</block>
-  <block id="b710bbf07a9ba1fa06f2e6f4e77a42db" category="paragraph">下表所示的頻寬與每個執行個體類型的AWS記錄限制相符。這些限制並不完全符合Cloud Volumes ONTAP 本公司所能提供的功能。如需預期效能、請<block ref="c23654021de34c23e6d408104aa3bf49" category="inline-link-rx"></block>參閱。</block>
   <block id="6b32e99bddf60938239aabe092cb4c16" category="paragraph">有多種授權選項可供Cloud Volumes ONTAP 選擇。每個選項都能讓您選擇符合需求的消費模式。</block>
   <block id="27fe4eb3edbaff8f250e2d51f7462681" category="inline-link">套件</block>
   <block id="13dba612a4f942a80cbc82c5f678d57c" category="inline-link">更多關於容量型授權的資訊</block>
@@ -712,4 +710,5 @@
   <block id="ef9be83cb59b0572a3581a6724316e48" category="list-text">如需 Google Cloud Platform 地區支援、請參閱<block ref="e55b14db85f4d4837890e415926626e0" category="inline-link-rx"></block>。</block>
   <block id="5a94f18247116693735ff13d8eeaa964" category="paragraph"><block ref="5a94f18247116693735ff13d8eeaa964" category="inline-link-rx"></block></block>
   <block id="c1a328cf0660e851f6654745d3aca99e" category="paragraph"><block ref="c1a328cf0660e851f6654745d3aca99e" category="inline-link-rx"></block></block>
+  <block id="fb83bdf454bf964031306f46d967b051" category="paragraph">下表所示的頻寬與每種執行個體類型的 AWS 文件化限制相符。這些限制與 Cloud Volumes ONTAP 所能提供的效能並不完全一致。有關預期效能，請參閱<block ref="f9e25e1e3616de01564541c204317f8f" category="inline-link-rx"></block>。</block>
 </blocks>
