@@ -636,8 +636,6 @@
   <block id="2819feead2b07762a4465189ab8b2f52" category="paragraph-title">對於HA配對、每個節點或整個HA配對的授權容量限制是多少？</block>
   <block id="7093c2c9844cf46dcd5d50c6d596d244" category="paragraph-title">對於HA配對、鏡射資料是否會根據授權容量限制計算？</block>
   <block id="40aa449308d0af16355f19e61ffe344b" category="paragraph">不、這不需要。HA配對中的資料會在節點之間同步鏡射、以便在Google Cloud發生故障時提供資料。例如、如果您在節點A上購買8 TB磁碟、則BlueXP也會在節點B上配置8 TB磁碟、用於鏡射資料。雖然已配置16 TB容量、但根據授權上限、僅需8 TB。</block>
-  <block id="9889b7a9df56580016f59ccd942fb1d1" category="inline-link">BlueXP版本說明</block>
-  <block id="619c180e46c9dec776a0347d35298e14" category="paragraph">最新版的BlueXP也會提供其他功能和增強功能。請參閱<block ref="6872c7556ed1cb501f7ddf52354e86ee" category="inline-link-rx"></block> 以取得詳細資料。</block>
   <block id="e31e3c79959ce68da0f39a39aabf0d65" category="section-title">9.11.1 P3（2022年10月19日）</block>
   <block id="2055b625eee4dec23845f63c299f5cc8" category="paragraph">如果Cloud Volumes ONTAP 您有執行3.9.22版或更新版本的Connector、現在所有雲端供應商都可以使用9.11.1 P3修補程式。BlueXP會提示您將現有系統升級至此修補程式版本。</block>
   <block id="4c7cf73669136d536c96ca7317eb5ceb" category="inline-link">檢視P3修補程式中修正的錯誤清單</block>
@@ -711,4 +709,11 @@
   <block id="5a94f18247116693735ff13d8eeaa964" category="paragraph"><block ref="5a94f18247116693735ff13d8eeaa964" category="inline-link-rx"></block></block>
   <block id="c1a328cf0660e851f6654745d3aca99e" category="paragraph"><block ref="c1a328cf0660e851f6654745d3aca99e" category="inline-link-rx"></block></block>
   <block id="fb83bdf454bf964031306f46d967b051" category="paragraph">下表所示的頻寬與每種執行個體類型的 AWS 文件化限制相符。這些限制與 Cloud Volumes ONTAP 所能提供的效能並不完全一致。有關預期效能，請參閱<block ref="f9e25e1e3616de01564541c204317f8f" category="inline-link-rx"></block>。</block>
+  <block id="117bdbda976fe8b3212bc3b6327a0a1b" category="inline-link">Cloud Volumes ONTAP</block>
+  <block id="7cf7a992b100434a4b9392e0f02faba3" category="paragraph">最新版本的 NetApp Console 還引入了其他功能和改進。詳情請參閱 <block ref="56e5ce972271b4b4616ecc1db39a9778" category="inline-link-rx"></block>。</block>
+  <block id="d463220f4236f1f4e8093aab7e58879e" category="section-title">9.11.1P20HF1（2026年12月7日）</block>
+  <block id="4f0adf0caa6c109f62bd061814c14444" category="paragraph">適用於所有雲端供應商的 Cloud Volumes ONTAP 9.11.1 P20HF1 修補程式現已發布。此修補程式與 ONTAP 9.11.1 Hotfix 相容。</block>
+  <block id="8ad3eb5eca42a4379abc9f1c9a2f829a" category="paragraph">對於您的 Cloud Volumes ONTAP 系統，控制台可能會提示您升級到此 Hotfix。但是，此 Hotfix 僅在控制台代理程式版本為 4.12.0 或更新版本時才支援。如果控制台代理程式版本低於 4.12.0，請忽略此提示。</block>
+  <block id="08853958e0db62fd50058fd45b355d7a" category="inline-link-macro">Console 代理 4.12.0</block>
+  <block id="8e8b20b71032c4ee10ed609d1fc74995" category="paragraph"><block ref="8e8b20b71032c4ee10ed609d1fc74995" category="inline-link-macro-rx"></block></block>
 </blocks>
